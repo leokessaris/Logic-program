@@ -1,0 +1,36 @@
+[gd_scene load_steps=4 format=3 uid="uid://bs7eumjc4x8a0"]
+
+[ext_resource type="Script" uid="uid://bolm0c6vphim6" path="res://scripts/draggable.gd" id="1_ulukm"]
+[ext_resource type="Script" uid="uid://dfqn3pto8ek5x" path="res://scenes/element.gd" id="2_0xve5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mhp35"]
+size = Vector2(48, 48)
+
+[node name="Element" type="Node2D"]
+script = ExtResource("1_ulukm")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("RectangleShape2D_mhp35")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -24.0
+offset_top = -24.0
+offset_right = 24.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+
+[node name="Node2D" type="Node2D" parent="."]
+script = ExtResource("2_0xve5")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

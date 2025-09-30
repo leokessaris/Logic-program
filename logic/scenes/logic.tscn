@@ -1,0 +1,394 @@
+[gd_scene load_steps=4 format=3 uid="uid://ek70d7iddlim"]
+
+[ext_resource type="Script" uid="uid://bgat1x7usd5qk" path="res://scenes/logic.gd" id="1_btgy8"]
+[ext_resource type="PackedScene" uid="uid://s6bc3pv1qmp4" path="res://scenes/gridpoint.tscn" id="1_cy2cy"]
+[ext_resource type="PackedScene" uid="uid://bs7eumjc4x8a0" path="res://scenes/element.tscn" id="2_bme16"]
+
+[node name="Logic" type="Node2D"]
+script = ExtResource("1_btgy8")
+inputs = 2
+outputs = 2
+
+[node name="Grid" type="Node2D" parent="."]
+position = Vector2(576, 324)
+
+[node name="Gridpoints" type="Node2D" parent="Grid"]
+
+[node name="Gridpoint2" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-336, -168)
+inputter = true
+
+[node name="Gridpoint3" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-288, -168)
+
+[node name="Gridpoint4" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-240, -168)
+
+[node name="Gridpoint5" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-192, -168)
+
+[node name="Gridpoint6" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-144, -168)
+
+[node name="Gridpoint7" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-96, -168)
+
+[node name="Gridpoint8" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-48, -168)
+
+[node name="Gridpoint9" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(0, -168)
+
+[node name="Gridpoint10" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(48, -168)
+
+[node name="Gridpoint11" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(96, -168)
+
+[node name="Gridpoint12" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(144, -168)
+
+[node name="Gridpoint13" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(192, -168)
+
+[node name="Gridpoint14" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(240, -168)
+
+[node name="Gridpoint15" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(288, -168)
+
+[node name="Gridpoint16" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(336, -168)
+outputter = true
+
+[node name="Gridpoint17" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-336, -120)
+inputter = true
+
+[node name="Gridpoint18" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-288, -120)
+
+[node name="Gridpoint19" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-240, -120)
+
+[node name="Gridpoint20" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-192, -120)
+
+[node name="Gridpoint21" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-144, -120)
+
+[node name="Gridpoint22" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-96, -120)
+
+[node name="Gridpoint23" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-48, -120)
+
+[node name="Gridpoint24" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(0, -120)
+
+[node name="Gridpoint25" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(48, -120)
+
+[node name="Gridpoint26" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(96, -120)
+
+[node name="Gridpoint27" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(144, -120)
+
+[node name="Gridpoint28" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(192, -120)
+
+[node name="Gridpoint29" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(240, -120)
+
+[node name="Gridpoint30" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(288, -120)
+
+[node name="Gridpoint31" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(336, -120)
+outputter = true
+
+[node name="Gridpoint32" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-336, -72)
+inputter = true
+
+[node name="Gridpoint33" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-288, -72)
+
+[node name="Gridpoint34" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-240, -72)
+
+[node name="Gridpoint35" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-192, -72)
+
+[node name="Gridpoint36" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-144, -72)
+
+[node name="Gridpoint37" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-96, -72)
+
+[node name="Gridpoint38" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-48, -72)
+
+[node name="Gridpoint39" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(0, -72)
+
+[node name="Gridpoint40" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(48, -72)
+
+[node name="Gridpoint41" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(96, -72)
+
+[node name="Gridpoint42" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(144, -72)
+
+[node name="Gridpoint43" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(192, -72)
+
+[node name="Gridpoint44" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(240, -72)
+
+[node name="Gridpoint45" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(288, -72)
+
+[node name="Gridpoint46" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(336, -72)
+outputter = true
+
+[node name="Gridpoint47" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-336, -24)
+inputter = true
+
+[node name="Gridpoint48" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-288, -24)
+
+[node name="Gridpoint49" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-240, -24)
+
+[node name="Gridpoint50" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-192, -24)
+
+[node name="Gridpoint51" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-144, -24)
+
+[node name="Gridpoint52" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-96, -24)
+
+[node name="Gridpoint53" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-48, -24)
+
+[node name="Gridpoint54" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(0, -24)
+
+[node name="Gridpoint55" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(48, -24)
+
+[node name="Gridpoint56" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(96, -24)
+
+[node name="Gridpoint57" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(144, -24)
+
+[node name="Gridpoint58" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(192, -24)
+
+[node name="Gridpoint59" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(240, -24)
+
+[node name="Gridpoint60" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(288, -24)
+
+[node name="Gridpoint61" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(336, -24)
+outputter = true
+
+[node name="Gridpoint62" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-336, 24)
+inputter = true
+
+[node name="Gridpoint63" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-288, 24)
+
+[node name="Gridpoint64" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-240, 24)
+
+[node name="Gridpoint65" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-192, 24)
+
+[node name="Gridpoint66" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-144, 24)
+
+[node name="Gridpoint67" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-96, 24)
+
+[node name="Gridpoint68" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-48, 24)
+
+[node name="Gridpoint69" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(0, 24)
+
+[node name="Gridpoint70" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(48, 24)
+
+[node name="Gridpoint71" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(96, 24)
+
+[node name="Gridpoint72" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(144, 24)
+
+[node name="Gridpoint73" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(192, 24)
+
+[node name="Gridpoint74" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(240, 24)
+
+[node name="Gridpoint75" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(288, 24)
+
+[node name="Gridpoint76" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(336, 24)
+outputter = true
+
+[node name="Gridpoint77" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-336, 72)
+inputter = true
+
+[node name="Gridpoint78" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-288, 72)
+
+[node name="Gridpoint79" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-240, 72)
+
+[node name="Gridpoint80" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-192, 72)
+
+[node name="Gridpoint81" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-144, 72)
+
+[node name="Gridpoint82" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-96, 72)
+
+[node name="Gridpoint83" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-48, 72)
+
+[node name="Gridpoint84" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(0, 72)
+
+[node name="Gridpoint85" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(48, 72)
+
+[node name="Gridpoint86" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(96, 72)
+
+[node name="Gridpoint87" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(144, 72)
+
+[node name="Gridpoint88" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(192, 72)
+
+[node name="Gridpoint89" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(240, 72)
+
+[node name="Gridpoint90" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(288, 72)
+
+[node name="Gridpoint91" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(336, 72)
+outputter = true
+
+[node name="Gridpoint92" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-336, 120)
+inputter = true
+
+[node name="Gridpoint93" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-288, 120)
+
+[node name="Gridpoint94" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-240, 120)
+
+[node name="Gridpoint95" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-192, 120)
+
+[node name="Gridpoint96" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-144, 120)
+
+[node name="Gridpoint97" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-96, 120)
+
+[node name="Gridpoint98" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-48, 120)
+
+[node name="Gridpoint99" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(0, 120)
+
+[node name="Gridpoint100" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(48, 120)
+
+[node name="Gridpoint101" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(96, 120)
+
+[node name="Gridpoint102" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(144, 120)
+
+[node name="Gridpoint103" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(192, 120)
+
+[node name="Gridpoint104" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(240, 120)
+
+[node name="Gridpoint105" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(288, 120)
+
+[node name="Gridpoint106" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(336, 120)
+outputter = true
+
+[node name="Gridpoint107" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-336, 168)
+inputter = true
+
+[node name="Gridpoint108" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-288, 168)
+
+[node name="Gridpoint109" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-240, 168)
+
+[node name="Gridpoint110" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-192, 168)
+
+[node name="Gridpoint111" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-144, 168)
+
+[node name="Gridpoint112" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-96, 168)
+
+[node name="Gridpoint113" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(-48, 168)
+
+[node name="Gridpoint114" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(0, 168)
+
+[node name="Gridpoint115" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(48, 168)
+
+[node name="Gridpoint116" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(96, 168)
+
+[node name="Gridpoint117" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(144, 168)
+
+[node name="Gridpoint118" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(192, 168)
+
+[node name="Gridpoint119" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(240, 168)
+
+[node name="Gridpoint120" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(288, 168)
+
+[node name="Gridpoint121" parent="Grid/Gridpoints" instance=ExtResource("1_cy2cy")]
+position = Vector2(336, 168)
+outputter = true
+
+[node name="Element" parent="." instance=ExtResource("2_bme16")]
+position = Vector2(136, 370)

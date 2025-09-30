@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://c41cj4pmi0vix"]
+
+[ext_resource type="Script" uid="uid://bolm0c6vphim6" path="res://scripts/draggable.gd" id="1_g8jaa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_15mg1"]
+size = Vector2(40, 40)
+
+[node name="Draggable" type="Node2D"]
+script = ExtResource("1_g8jaa")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("RectangleShape2D_15mg1")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+mouse_filter = 1
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]
