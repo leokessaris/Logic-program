@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://ek70d7iddlim"]
+[gd_scene load_steps=5 format=3 uid="uid://ek70d7iddlim"]
 
-[ext_resource type="Script" uid="uid://bgat1x7usd5qk" path="res://scenes/logic.gd" id="1_btgy8"]
+[ext_resource type="Script" uid="uid://bgat1x7usd5qk" path="res://scripts/logic.gd" id="1_btgy8"]
 [ext_resource type="PackedScene" uid="uid://s6bc3pv1qmp4" path="res://scenes/gridpoint.tscn" id="1_cy2cy"]
-[ext_resource type="PackedScene" uid="uid://bs7eumjc4x8a0" path="res://scenes/element.tscn" id="2_bme16"]
+[ext_resource type="Script" uid="uid://c3poessd1lx2p" path="res://scripts/andButton.gd" id="3_btgy8"]
+[ext_resource type="Script" uid="uid://bs6tp1ncdl76i" path="res://scripts/notButton.gd" id="4_pmd3i"]
 
 [node name="Logic" type="Node2D"]
 script = ExtResource("1_btgy8")
@@ -390,5 +391,21 @@ position = Vector2(288, 168)
 position = Vector2(336, 168)
 outputter = true
 
-[node name="Element" parent="." instance=ExtResource("2_bme16")]
-position = Vector2(136, 370)
+[node name="And" type="Button" parent="."]
+offset_left = 476.0
+offset_top = 581.0
+offset_right = 515.0
+offset_bottom = 612.0
+text = "And"
+script = ExtResource("3_btgy8")
+
+[node name="Not" type="Button" parent="."]
+offset_left = 701.0
+offset_top = 580.0
+offset_right = 738.0
+offset_bottom = 611.0
+text = "Not"
+script = ExtResource("4_pmd3i")
+
+[connection signal="pressed" from="And" to="And" method="_on_pressed"]
+[connection signal="pressed" from="Not" to="Not" method="_on_pressed"]

@@ -1,0 +1,51 @@
+[gd_scene load_steps=5 format=3 uid="uid://0b0bxl5ls8qu"]
+
+[ext_resource type="PackedScene" uid="uid://bs7eumjc4x8a0" path="res://scenes/element.tscn" id="1_7mp26"]
+[ext_resource type="Script" uid="uid://cqcdh0l70fgmb" path="res://scripts/not.gd" id="1_8lq6c"]
+[ext_resource type="Script" uid="uid://djufdxsx5q5ba" path="res://scripts/inputButton.gd" id="3_6wei8"]
+[ext_resource type="Script" uid="uid://dylpw4wweriqh" path="res://scripts/outputButton.gd" id="4_3pm4n"]
+
+[node name="Not" type="Node2D"]
+script = ExtResource("1_8lq6c")
+
+[node name="Element" parent="." instance=ExtResource("1_7mp26")]
+
+[node name="Input" type="Button" parent="Element"]
+modulate = Color(0, 0, 0, 1)
+self_modulate = Color(0, 0, 0, 1)
+z_index = 2
+offset_left = -22.0
+offset_top = -3.0
+offset_right = -14.0
+offset_bottom = 5.0
+script = ExtResource("3_6wei8")
+
+[node name="Output" type="Button" parent="Element"]
+modulate = Color(0, 0, 0, 1)
+self_modulate = Color(0, 0, 0, 1)
+z_index = 2
+offset_left = 15.0
+offset_top = -2.0
+offset_right = 23.0
+offset_bottom = 6.0
+script = ExtResource("4_3pm4n")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Element"]
+modulate = Color(0, 0, 0, 1)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+text = "Not"
+horizontal_alignment = 1
+
+[connection signal="pressed" from="Element/Input" to="Element/Input" method="_on_pressed"]
+[connection signal="pressed" from="Element/Output" to="Element/Output" method="_on_pressed"]
