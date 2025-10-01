@@ -1,12 +1,6 @@
 extends Node2D
 
 var dragging = false
-
-func _on_area_2d_mouse_entered():
-	pass
-
-func _on_area_2d_mouse_exited():
-	pass
 	
 func _process(delta: float) -> void:
 	if dragging:
